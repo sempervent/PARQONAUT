@@ -1,6 +1,6 @@
 # Transform workflows
 
-PARQONAUT v0.9 runs Parquet transforms on the shared **`parqonaut-columnar`** batch pipeline (Apache Arrow/Parquet **54.3.1**). Streamable transform spec steps can fuse in memory with **zero intermediate Parquet staging**; barriers (for example **split**) appear explicitly in dry-run plans.
+PARQONAUT runs Parquet transforms on the shared **`parqonaut-columnar`** batch pipeline (Apache Arrow/Parquet **60.3.0**). Streamable transform spec steps can fuse in memory with **zero intermediate Parquet staging**; barriers (for example **split**) appear explicitly in dry-run plans.
 
 ## Commands
 

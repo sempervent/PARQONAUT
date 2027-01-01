@@ -2,7 +2,7 @@
 
 ## Status
 
-Accepted (v0.9.0 implementation in progress)
+Accepted for v0.9.0. The current workspace lock is **Apache Arrow / Parquet 60.3.0**. The 54.3.1 pins below record the original v0.9 decision.
 
 ## Context
 

@@ -4,7 +4,7 @@ Operational guide for running `prqnt serve` as a long-running service. Note: PAR
 
 ## 1. Installation and Upgrade
 
-Install from a verified release archive (`tar.gz` + `SHA256SUMS`), container image (`Dockerfile`), or `cargo build --release --locked -p parqonaut-cli --bin prqnt`.
+Build `prqnt` from source with `cargo build --release --locked -p parqonaut-cli --bin prqnt`, or build the container image from `Dockerfile`. See [Installation](./installation.md). No GitHub Release currently publishes `tar.gz` archives or `SHA256SUMS`. `v1.0.0-rc.1` is an unpublished release candidate; the latest published GitHub Release is [v0.9.2](https://github.com/sempervent/PARQONAUT/releases/tag/v0.9.2).
 
 Before upgrading an existing instance:
 

@@ -41,10 +41,10 @@ prqnt doctor ./fixtures/orchestration/shipwreck/02-safe-repairs \
 ```bash
 git clone https://github.com/sempervent/PARQONAUT
 cd PARQONAUT
-cargo build --release -p parqonaut-cli --bin prqnt
+cargo build --release --locked -p parqonaut-cli --bin prqnt
 ```
 
-See [Installation](./installation.md) for `cargo install --git …` and feature flags.
+See [Installation](./installation.md) for source builds, `cargo install --git …`, and the published `v0.9.2` GitHub Release. `v1.0.0-rc.1` is an unpublished release candidate.
 
 ## Where to go next
 
@@ -55,4 +55,4 @@ See [Installation](./installation.md) for `cargo install --git …` and feature 
 
 ## Boundaries and release state
 
-Capability and safety boundaries change by release. Read [Documentation edition](./doc-edition.md), [Changelog](./changelog.md), and the release notes under `history/` for the version you are running. Do not assume hosted Pages matches the latest GitHub Release tag without checking the edition table.
+Capability and safety boundaries change by release. Read [Documentation edition](./doc-edition.md) and [Changelog](./changelog.md) for the version this book was built from. The latest published GitHub Release is [v0.9.2](https://github.com/sempervent/PARQONAUT/releases/tag/v0.9.2); `v1.0.0-rc.1` remains an unpublished release candidate. Do not assume hosted Pages matches that Release tag without checking the edition table.
