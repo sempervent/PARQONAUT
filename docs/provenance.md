@@ -63,10 +63,10 @@ Refactored from binary-only to library + CLI wrapper. Parquet writer completed f
 
 | Artifact | Purpose |
 |----------|---------|
-| [`LICENSE`](../LICENSE) | MIT — default license for the combined PARQONAUT work |
-| [`LICENSE-APACHE-2.0`](../LICENSE-APACHE-2.0) | Apache-2.0 text for `parqonaut-transform` dual-license option |
-| [`NOTICE`](../NOTICE) | Copyright and attribution summary |
-| [`THIRD_PARTY_LICENSES.md`](../THIRD_PARTY_LICENSES.md) | Factual record of predecessor licenses and import scope |
+| [`LICENSE`](https://github.com/sempervent/PARQONAUT/blob/main/LICENSE) | MIT — default license for the combined PARQONAUT work |
+| [`LICENSE-APACHE-2.0`](https://github.com/sempervent/PARQONAUT/blob/main/LICENSE-APACHE-2.0) | Apache-2.0 text for `parqonaut-transform` dual-license option |
+| [`NOTICE`](https://github.com/sempervent/PARQONAUT/blob/main/NOTICE) | Copyright and attribution summary |
+| [`THIRD_PARTY_LICENSES.md`](https://github.com/sempervent/PARQONAUT/blob/main/THIRD_PARTY_LICENSES.md) | Factual record of predecessor licenses and import scope |
 
 ### parqknife licensing note
 
@@ -74,9 +74,9 @@ At import time, parqknife's `Cargo.toml` declared `MIT OR Apache-2.0`, but its r
 
 1. Retains `license = "MIT OR Apache-2.0"` on `crates/parqonaut-transform/Cargo.toml` (matching upstream crate metadata).
 2. Does **not** include the upstream AGPL license file.
-3. Provides [`LICENSE-APACHE-2.0`](../LICENSE-APACHE-2.0) for recipients who elect the Apache-2.0 option.
+3. Provides [`LICENSE-APACHE-2.0`](https://github.com/sempervent/PARQONAUT/blob/main/LICENSE-APACHE-2.0) for recipients who elect the Apache-2.0 option.
 
-This documents what was observed upstream; it is not a legal determination of applicable terms. Consult [`THIRD_PARTY_LICENSES.md`](../THIRD_PARTY_LICENSES.md) for full detail.
+This documents what was observed upstream; it is not a legal determination of applicable terms. Consult [`THIRD_PARTY_LICENSES.md`](https://github.com/sempervent/PARQONAUT/blob/main/THIRD_PARTY_LICENSES.md) for full detail.
 
 ## Git History
 

@@ -30,7 +30,7 @@ No operation is emitted from policy alone without a matching diagnosed condition
 
 ## Safety classes
 
-See [ADR-0005](../docs/adr/ADR-0005-repair-safety-classification.md).
+See [ADR-0005](./adr/ADR-0005-repair-safety-classification.md).
 
 - **Safe** — auto-executable (recompress, merge compatible small files, resize row groups).
 - **ReviewRequired** — present in plans; never auto-executed (schema alignment, casts, renames).
@@ -46,5 +46,5 @@ Staging directories (`.parqonaut-staging-<uuid>/`) are retained on failure.
 Plan **operation IDs** and **plan_id** are derived from canonical JSON hashes of finding-linked
 content and policy parameters. Execution IDs remain random UUIDs.
 
-See [ADR-0004](../docs/adr/ADR-0004-evidence-driven-repair-planning.md) and
-[ADR-0006](../docs/adr/ADR-0006-dataset-fingerprint-stale-plan-rejection.md).
+See [ADR-0004](./adr/ADR-0004-evidence-driven-repair-planning.md) and
+[ADR-0006](./adr/ADR-0006-dataset-fingerprint-stale-plan-rejection.md).

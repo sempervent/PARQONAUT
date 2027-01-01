@@ -15,6 +15,8 @@ scripts/check-active-naming.sh
 
 rm -rf "${DOCS_OUTPUT}"
 "${REPO_ROOT}/.tools/bin/mdbook" build --dest-dir "${DOCS_OUTPUT}"
+python3 "$(dirname "$0")/rewrite-html-links.py" "${DOCS_OUTPUT}"
+python3 "$(dirname "$0")/check-html-links.py" "${DOCS_OUTPUT}"
 
 if find "${DOCS_OUTPUT}" -path '*history*' -name '*.html' | grep -q .; then
   echo "history pages leaked into site output" >&2
