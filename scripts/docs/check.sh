@@ -9,6 +9,7 @@ cd "${REPO_ROOT}"
 cargo build -q -p parqonaut-cli --bin prqnt
 cargo xtask docs cli --check
 cargo xtask docs openapi --check
+bash "$(dirname "$0")/update-doc-edition.sh"
 python3 "$(dirname "$0")/check-links.py"
 scripts/check-active-naming.sh
 

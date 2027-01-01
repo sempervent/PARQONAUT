@@ -18,3 +18,4 @@ ADRs capture durable design decisions for PARQONAUT. They are repository history
 | [0012](./ADR-0012-journaling-and-resume-semantics.md) | Journaling and resume semantics |
 | [0013](./ADR-0013-concurrency-locking-and-overlap-prevention.md) | Concurrency and overlap prevention |
 | [0014](./ADR-0014-plan-bound-batch-authorization.md) | Plan-bound batch authorization |
+| [0015](./ADR-0015-columnar-stack-convergence.md) | Columnar stack convergence |

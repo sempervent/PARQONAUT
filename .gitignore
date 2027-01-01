@@ -4,6 +4,9 @@ debug
 target
 .tools/
 
+# Generated at mdBook build time (see scripts/docs/update-doc-edition.sh)
+/docs/doc-edition.md
+
 python/**/.venv/
 python/**/.pytest_cache/
 python/**/.ruff_cache/

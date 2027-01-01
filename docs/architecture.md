@@ -44,9 +44,9 @@ parqonaut-service →  HTTP router, auth, metrics, OpenAPI
 
 Lineage of imported components is documented in [Provenance](./provenance.md) and [ADR index](./adr/README.md).
 
-## Columnar execution (v0.9+)
+## Columnar execution
 
-Product engines share **Apache Arrow / Parquet 54.3.1** and `parqonaut-columnar` batch-stream contracts (`BatchSource`, `BatchSink`, bounded `BatchStream`). Stream conversion, transform, repair data movers, and storage-backed I/O converge on `RecordBatch` pipelines. See [ADR-0015](./adr/ADR-0015-columnar-stack-convergence.md) and [Pipelines](./pipelines.md).
+Product engines share **Apache Arrow / Parquet 60.3.0** (`Cargo.lock`) and `parqonaut-columnar` batch-stream contracts (`BatchSource`, `BatchSink`, bounded `BatchStream`). Stream conversion, transform, repair data movers, and storage-backed I/O converge on `RecordBatch` pipelines. See [ADR-0015](./adr/ADR-0015-columnar-stack-convergence.md) for the original convergence decision and [Pipelines](./pipelines.md) for the current batch-stream layout.
 
 Prior multi-stack layout is documented in [ADR-0002](./adr/ADR-0002-coexisting-arrow-stacks.md) (superseded).
 
