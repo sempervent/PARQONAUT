@@ -77,7 +77,7 @@ Plugin execution bridge, `parqonaut-*` namespace migration, and server/S3 execut
 ### Fixed
 
 - PATH-aware `PARQONAUT_PLUGIN_PYTHON` resolution, bounded stderr draining without EOF spin, RAII child/worker cleanup, and abort-before-commit guarantees on local and S3 batch failures
-- See [v0.10.0 release notes](docs/history/v0.10.0/release-notes.md) and [acceptance record](docs/history/v0.10.0/acceptance.md)
+- See [v0.10.0 release notes](https://github.com/sempervent/PARQONAUT/blob/main/docs/history/v0.10.0/release-notes.md) and [acceptance record](https://github.com/sempervent/PARQONAUT/blob/main/docs/history/v0.10.0/acceptance.md)
 
 ## [0.9.2] - 2026-09-21
 
@@ -133,7 +133,7 @@ Transform and streaming workflow release.
 - Resumable streaming conversion with checkpoint identity, stale detection, and staged output
 - `parqonaut-workflow` progress and plan contracts; progress observer implementations
 - Transform/stream fixtures, demos (`just transform-demo`, `stream-demo`, `stream-resume-demo`)
-- Public docs: [transform](docs/transform.md), [streaming](docs/streaming.md), [roadmap](docs/roadmap.md)
+- Public docs: [transform](https://github.com/sempervent/PARQONAUT/blob/main/docs/transform.md), [streaming](https://github.com/sempervent/PARQONAUT/blob/main/docs/streaming.md), [roadmap](https://github.com/sempervent/PARQONAUT/blob/main/docs/roadmap.md)
 
 ### Changed
 

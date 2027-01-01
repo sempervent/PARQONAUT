@@ -13,6 +13,7 @@ bash "$(dirname "$0")/update-doc-edition.sh"
 
 rm -rf "${DOCS_OUTPUT}"
 "${REPO_ROOT}/.tools/bin/mdbook" build --dest-dir "${DOCS_OUTPUT}"
+python3 "$(dirname "$0")/rewrite-html-links.py" "${DOCS_OUTPUT}"
 
 RUSTDOC_OUT="${REPO_ROOT}/target/rustdoc-cargo"
 rm -rf "${RUSTDOC_OUT}"
@@ -35,5 +36,6 @@ EOF
 
 mkdir -p "${DOCS_OUTPUT}/openapi"
 cp "${REPO_ROOT}/fixtures/api/openapi-v1.json" "${DOCS_OUTPUT}/openapi/openapi.json"
+python3 "$(dirname "$0")/check-html-links.py" "${DOCS_OUTPUT}"
 
 echo "documentation site: ${DOCS_OUTPUT}"
