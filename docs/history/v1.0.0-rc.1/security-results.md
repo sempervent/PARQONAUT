@@ -6,7 +6,7 @@ Executed against committed root `Cargo.lock` and `deny.toml`:
 
 | Check | Command | Outcome | Notes |
 |---|---|---|---|
-| RustSec vulnerability audit | `cargo audit` | **PASS** (0 vulnerabilities, 0 ignored) | 2 unmaintained warnings (`chrono` `RUSTSEC-2026-0543` transitive via `sqlx-core`/`object_store`, `unsafe-libyaml` `RUSTSEC-2024-0449` via `serde_yaml`) |
+| RustSec vulnerability audit | `cargo audit` | **PASS** (0 vulnerabilities, 0 ignored) | Unmaintained/yanked warnings only (`chrono` `RUSTSEC-2026-0543`, etc.) |
 | Cargo Deny policy check | `cargo deny check` | **PASS** | `advisories ok, bans ok, licenses ok, sources ok` |
 
 ### Remediation of `RUSTSEC-2026-0459` & `RUSTSEC-2026-0592`
@@ -14,6 +14,12 @@ Executed against committed root `Cargo.lock` and `deny.toml`:
 - **`RUSTSEC-2026-0459` (`libsqlite3-sys`, CVE-2026-119375):** Previously `Cargo.lock` pinned `libsqlite3-sys 0.30.1` (bundled SQLite `3.49.x`) even though `sqlx-sqlite 0.9.1` already permits `libsqlite3-sys >=0.30.1, <0.41.0`. Upgraded `Cargo.lock` via `cargo update -p libsqlite3-sys` to **`libsqlite3-sys 0.40.0`**, which bundles patched SQLite **`3.54.1`**. Removed the `RUSTSEC-2026-0459` ignore from `deny.toml` and `.github/workflows/ci.yml`.
 - **`RUSTSEC-2026-0592` (`url` stack overflow in `Url::origin()`):** Upgraded `Cargo.lock` via `cargo update -p url@2.5.8 --precise 2.5.9` (`url 2.5.9`, `form_urlencoded 1.2.3`).
 - **Residual SQLite Hygiene:** PARQONAUT still opens SQLite exclusively for operator-owned local state (`parqonaut.sqlite`) and batch run journals (`journal.sqlite`), never on untrusted user Parquet/CSV/S3 files.
+
+### Remediation of `RUSTSEC-2026-0649`, `0650`, `0659`, and `RUSTSEC-2026-0595` (2027-01-01)
+
+- **`serde_json` (`RUSTSEC-2026-0649`, `0650`, `0659`):** Workspace pin and `Cargo.lock` upgraded to **`serde_json 1.0.157`** (no advisory suppression).
+- **`parquet` encrypted Bloom filter (`RUSTSEC-2026-0595`):** Workspace `arrow` / `parquet` upgraded to **`60.3.0`**; repair fixtures and canonical plan goldens regenerated via `cargo xtask fixtures repair` and `cargo xtask golden-plans`.
+- **`deny.toml`:** Removed stale `RUSTSEC-2024-0449` ignore entry that triggered `advisory-not-detected` under `cargo-deny` 0.22.
 
 ## 2. Python SDK (`python/parqonaut_plugins`) Audit
 
