@@ -2,6 +2,16 @@
 
 [Overview](./README.md)
 
+- [Documentation edition](./doc-edition.md)
+
+# Diagnose and repair Parquet datasets
+
+- [Diagnosis and repair](./repair.md)
+- [Scanning](./scan.md)
+- [Repair model](./repair-model.md)
+- [Repair planning](./repair-planning.md)
+- [Repair policy](./repair-policy.md)
+
 # Getting Started
 
 - [Quick start](./getting-started.md)
@@ -12,8 +22,6 @@
 - [Command overview](./cli.md)
 - [Transform workflows](./transform.md)
 - [Streaming conversion](./streaming.md)
-- [Scanning](./scan.md)
-- [Diagnosis and repair](./repair.md)
 - [Schema reconciliation](./schema-reconciliation.md)
 - [Batch orchestration](./batch-orchestration.md)
 - [Object storage](./object-storage.md)

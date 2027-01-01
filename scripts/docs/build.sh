@@ -9,6 +9,7 @@ cd "${REPO_ROOT}"
 cargo build -q -p parqonaut-cli --bin prqnt
 cargo xtask docs cli
 cargo xtask docs openapi
+bash "$(dirname "$0")/update-doc-edition.sh"
 
 rm -rf "${DOCS_OUTPUT}"
 "${REPO_ROOT}/.tools/bin/mdbook" build --dest-dir "${DOCS_OUTPUT}"

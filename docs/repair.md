@@ -1,5 +1,7 @@
 # Diagnosis and repair
 
+Use this guide to **repair Parquet datasets** safely: forensic **scan**, **diagnose**, durable **plan**, authorized **execute**, and **verify** on a separate output path.
+
 PARQONAUT repair is **evidence-driven** and **plan-bound**:
 
 1. **Scan** the source dataset (read-only).
